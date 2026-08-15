@@ -1,4 +1,4 @@
-"""GreenPath AI — a small, resilient hackathon MVP.
+"""Cool_Route — a small, resilient hackathon MVP.
 
 Run with: streamlit run app.py
 The app uses City of Melbourne Open Data when it is available.  It deliberately
@@ -384,8 +384,8 @@ def add_map(selected_key: str, routes: Iterable[Route], start: tuple[float, floa
 
 
 def main() -> None:
-    st.set_page_config(page_title="GreenPath AI", layout="wide")
-    st.title("GreenPath AI")
+    st.set_page_config(page_title="Cool_Route", layout="wide")
+    st.title("Cool_Route")
     st.caption("The route that understands what matters to you.")
 
     locations = load_locations()
@@ -454,7 +454,7 @@ def main() -> None:
                 st.rerun()
 
     selected = metrics.loc[metrics.key == selected_key].iloc[0]
-    st.subheader("GreenPath recommends")
+    st.subheader("Cool_Route recommends")
     st.write(
         f"**{recommended.route}** best matches **{preference}**. "
         f"The selected route takes {int(selected.minutes)} minutes, with a green exposure score of "

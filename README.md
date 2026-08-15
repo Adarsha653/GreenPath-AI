@@ -1,4 +1,4 @@
-# GreenPath AI MVP
+# Cool_Route MVP
 
 An intentionally small Streamlit hackathon prototype for the curated walking journey **Federation Square → Melbourne Museum**.
 
